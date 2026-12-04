@@ -1,0 +1,87 @@
+Package: libvlc5
+Source: vlc
+Version: 3.0.24-0+deb13u1
+Architecture: amd64
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 310
+Depends: libc6 (>= 2.34), libvlccore9 (>= 3.0.24)
+Recommends: libvlc-bin (= 3.0.24-0+deb13u1)
+Filename: ./libvlc5_3.0.24-0+deb13u1_amd64.deb
+Size: 144304
+MD5sum: c8468f42d10d7974c3d7fa803ded4348
+SHA1: c5964dc6a38695cfc97175d8d217de42d709452a
+SHA256: cba9dd30444ac00915a6a981287e817992695c6d5f09911906a84d1a173db162
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.videolan.org/vlc/
+Description: multimedia player and streamer library
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains the shared library required by applications using VLC
+ features.
+
+Package: vlc
+Version: 3.0.24-0+deb13u1
+Architecture: amd64
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 204
+Depends: vlc-bin (= 3.0.24-0+deb13u1), vlc-plugin-base (= 3.0.24-0+deb13u1), vlc-plugin-qt (= 3.0.24-0+deb13u1), vlc-plugin-video-output (= 3.0.24-0+deb13u1)
+Recommends: vlc-l10n (= 3.0.24-0+deb13u1), vlc-plugin-access-extra (= 3.0.24-0+deb13u1), vlc-plugin-notify (= 3.0.24-0+deb13u1), vlc-plugin-samba (= 3.0.24-0+deb13u1), vlc-plugin-skins2 (= 3.0.24-0+deb13u1), vlc-plugin-video-splitter (= 3.0.24-0+deb13u1), vlc-plugin-visualization (= 3.0.24-0+deb13u1)
+Suggests: vlc-plugin-fluidsynth (= 3.0.24-0+deb13u1), vlc-plugin-jack (= 3.0.24-0+deb13u1), vlc-plugin-pipewire, vlc-plugin-svg (= 3.0.24-0+deb13u1)
+Provides: mp3-decoder
+Filename: ./vlc_3.0.24-0+deb13u1_amd64.deb
+Size: 114728
+MD5sum: 142274b883f32a5e472fe04822929fc7
+SHA1: 1c8878b0d1a6b2ebc7d1e190505051ab6af9c8be
+SHA256: 15d647be8392c26ba3671936f9d1e34cfe1e9d51bfc791ee0598e0610870f92e
+Section: video
+Priority: optional
+Homepage: https://www.videolan.org/vlc/
+Description: multimedia player and streamer
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ VLC can also be used as a streaming server that duplicates the stream it
+ reads and multicasts them through the network to other clients, or serves
+ them through HTTP.
+ .
+ VLC has support for on-the-fly transcoding of audio and video formats, either
+ for broadcasting purposes or for movie format transformations. Support for
+ most output methods is provided by this package, but features can be added by
+ installing additional plugins:
+  * vlc-plugin-access-extra
+  * vlc-plugin-fluidsynth
+  * vlc-plugin-jack
+  * vlc-plugin-notify
+  * vlc-plugin-samba
+  * vlc-plugin-skins2
+  * vlc-plugin-svg
+  * vlc-plugin-video-splitter
+  * vlc-plugin-visualization
+
+Package: vlc-bin
+Source: vlc
+Version: 3.0.24-0+deb13u1
+Architecture: amd64
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 357
+Depends: libvlc-bin (= 3.0.24-0+deb13u1), libc6 (>= 2.38), libvlc5 (>= 3.0.24)
+Filename: ./vlc-bin_3.0.24-0+deb13u1_amd64.deb
+Size: 132428
+MD5sum: 62890175ca368fa0ab626d10ebe8e5f0
+SHA1: 92d421f318aa80c58cb5070cff06c60878502c8a
+SHA256: 979d4f6fa3d135d561f89f4365352ec2b907d5495cd5d34d9001bb4f2c48f3e0
+Section: video
+Priority: optional
+Homepage: https://www.videolan.org/vlc/
+Description: binaries from VLC
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains the VLC's binaries.
+
